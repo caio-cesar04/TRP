@@ -1,0 +1,8 @@
+{
+  "appId": "br.com.trp.veiculo",
+  "appName": "TRP Veículo",
+  "webDir": "dist",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}
