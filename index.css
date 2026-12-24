@@ -1,0 +1,121 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 24% 97%;
+    --foreground: 210 20% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 20% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 20% 12%;
+    --primary: 210 22% 14%;
+    --primary-foreground: 40 24% 97%;
+    --secondary: 40 16% 93%;
+    --secondary-foreground: 210 20% 16%;
+    --muted: 40 16% 94%;
+    --muted-foreground: 210 10% 44%;
+    --accent: 40 20% 92%;
+    --accent-foreground: 210 20% 16%;
+    --brand: 30 88% 48%;
+    --brand-foreground: 0 0% 100%;
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 14% 88%;
+    --input: 30 14% 88%;
+    --ring: 30 88% 48%;
+    --hero: 210 22% 11%;
+    --hero-surface: 210 18% 18%;
+    --hero-foreground: 40 24% 97%;
+    --hero-muted: 210 12% 70%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+    --font-heading: 'Sora', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Sora', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 22% 8%;
+    --foreground: 40 20% 95%;
+    --card: 210 20% 11%;
+    --card-foreground: 40 20% 95%;
+    --popover: 210 20% 11%;
+    --popover-foreground: 40 20% 95%;
+    --primary: 40 20% 95%;
+    --primary-foreground: 210 22% 10%;
+    --secondary: 210 16% 17%;
+    --secondary-foreground: 40 20% 95%;
+    --muted: 210 16% 16%;
+    --muted-foreground: 210 12% 65%;
+    --accent: 210 16% 18%;
+    --accent-foreground: 40 20% 95%;
+    --brand: 32 90% 56%;
+    --brand-foreground: 210 22% 10%;
+    --destructive: 0 62% 42%;
+    --destructive-foreground: 40 20% 95%;
+    --border: 210 14% 20%;
+    --input: 210 14% 20%;
+    --ring: 32 90% 56%;
+    --hero: 210 20% 12%;
+    --hero-surface: 210 16% 19%;
+    --hero-foreground: 40 20% 95%;
+    --hero-muted: 210 12% 68%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+.logo-mark {
+  background-color: #ffffff;
+}
+
+.logo-mark img {
+  filter: none;
+}
+
+.dark .logo-mark {
+  background-color: #000000;
+}
+
+.dark .logo-mark img {
+  filter: invert(1);
+}
